@@ -1,0 +1,1 @@
+See this extension's [Privacy Policy](https://github.com/x0a/uBO-YouTube/wiki/Privacy-Policy)
